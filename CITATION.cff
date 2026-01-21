@@ -7,7 +7,7 @@ authors:
     given-names: "Abu Bakar"
 version: 0.1.0
 date-released: 2026-01-21
-repository-code: "https://github.com/abrarf123/prescription-ocr-benchmark
+repository-code: "https://github.com/abrarf123/prescription-ocr-benchmark"
 keywords:
   - OCR
   - medical prescriptions
