@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it."
+title: "Prescription OCR Benchmark: EasyOCR vs TrOCR on a Small-Scale Curated Dataset"
+type: software
+authors:
+  - family-names: "Rafi"
+    given-names: "Abu Bakar"
+version: 0.1.0
+date-released: 2026-01-21
+repository-code: "https://github.com/<your-username>/<repo-name>"
+keywords:
+  - OCR
+  - medical prescriptions
+  - handwriting recognition
+  - EasyOCR
+  - TrOCR
+  - benchmarking
+license: MIT
